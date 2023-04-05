@@ -4,6 +4,8 @@
 
 ***
 
+<details>
+<summary>Task 1</summary>
 
 * ### 1️⃣ Write application which prints the Multiplication Table up to 10 and merge your file with the [karastoyanov / linux-hobby-club / development](https://github.com/karastoyanov/linux-hobby-club/)
 
@@ -50,10 +52,17 @@
 
 ### ℹ️ If the assignment is done properly, your pull request will be merged to the development branch of the parent repository.
 
+</details>
+
 ***
 
-> 
 
+<details>
+<summary>Task 2</summary>
 * ### 2️⃣ 
+
+
+
+</details>
 
 
