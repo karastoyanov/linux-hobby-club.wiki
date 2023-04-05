@@ -1,6 +1,6 @@
-### * The following exercises will help you in the process of getting familiar with the Bash console and working with Git.
+### The following exercises will help you in the process of getting familiar with the Bash console and working with Git.
 
-#### * * Execute the assignments bellow, preferably on Linux Debian VM. If you don't have Linux virtual machine setup, you can download an exported .`ova` file for Oracle VM VirtualBox from the [LINK](https://drive.google.com/file/d/1hzwOytnheoEV3Yaa85QGsN00eXarjOZk/view?usp=share_link). If you don't have yet a Git setup on your Linux VM follow the steps from [this ](https://github.com/karastoyanov/linux-hobby-club/wiki/How-to-set-Git-on-Linux-and-connect-to-GitHub-with-SSH)guide to generate SSH key and upload it to your GutHub profile 
+#### Execute the assignments bellow, preferably on Linux Debian VM. If you don't have Linux virtual machine setup, you can download an exported .`ova` file for Oracle VM VirtualBox from the [LINK](https://drive.google.com/file/d/1hzwOytnheoEV3Yaa85QGsN00eXarjOZk/view?usp=share_link). If you don't have yet a Git setup on your Linux VM follow the steps from [this ](https://github.com/karastoyanov/linux-hobby-club/wiki/How-to-set-Git-on-Linux-and-connect-to-GitHub-with-SSH)guide to generate SSH key and upload it to your GutHub profile 
 
 ***
 
