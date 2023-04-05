@@ -4,7 +4,7 @@
 
 ***
 
-### 1️⃣ Write application which prints the Multiplication Table up to 10 and merge your file with the [karastoyanov / linux-hobby-club / development](https://github.com/karastoyanov/linux-hobby-club/)
+* ### 1️⃣ Write application which prints the Multiplication Table up to 10 and merge your file with the [karastoyanov / linux-hobby-club / development](https://github.com/karastoyanov/linux-hobby-club/)
   * 1️⃣.1️⃣ Fork the original [repository](https://github.com/karastoyanov/linux-hobby-club) to your personal account
   * 1️⃣.2️⃣ Clone the repository with `git clone` inside your Debian VM. ⚠️ Use the `SSH` URL address, not `HTTPS`
   * 1️⃣.3️⃣ Inside the repository you will find different directories for each programming language (Default Languages are: Python, JavaScript, C#, Java, C++)
