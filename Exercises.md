@@ -4,6 +4,8 @@
 
 ***
 
+> 
+
 ### 1️⃣ Write application which prints the Multiplication Table up to 10 and merge your file with the [karastoyanov / linux-hobby-club / development](https://github.com/karastoyanov/linux-hobby-club/)
 
   * 1️⃣.1️⃣ Fork the original [repository](https://github.com/karastoyanov/linux-hobby-club) to your personal account
@@ -51,7 +53,8 @@
 
 ***
 
+> 
 
-2.
+### 2️⃣ 
 
 
